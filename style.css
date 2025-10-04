@@ -1,0 +1,314 @@
+body
+{
+     color:black;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    font-weight:900px ;
+    background-image:url(anime2.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+
+.home
+{
+font-size: 30px;
+    color: white;
+    background-color: black;
+    font-weight: bold;
+    text-decoration:double ;
+    margin-left: 720px;
+    border: black;
+    border-style: solid;
+    border-radius: 15px;
+    height: 40;
+    width: 300;
+    background: black;
+}
+
+.abt
+{
+font-size: 30px;
+    color: white;
+    background-color: black;
+    font-weight: bold;
+    text-decoration:double ;
+    border: black;
+    border-style: solid;
+    border-radius: 15px;
+    height: 40;
+    width: 300;
+    background: black;
+}
+
+.prod
+{
+font-size: 30px;
+    color: white;
+    background-color: black;
+    font-weight: bold;
+    text-decoration:double ;
+    border: black;
+    border-style: solid;
+    border-radius: 15px;
+    height: 40;
+    width: 300;
+    background: black;
+}
+
+.cont
+{
+font-size: 30px;
+    color: white;
+    background-color: black;
+    font-weight: bold;
+    text-decoration:double ;
+    border: black;
+    border-style: solid;
+    border-radius: 15px;
+    height: 40;
+    width: 300;
+    background: black;
+}
+
+.OP 
+{
+    font-size: 35px;
+    color: black;
+    border: beige;
+    text-align: center;
+    border-width: 5px ;
+    border-style: solid;
+    border-radius: 15px;
+    height: 40;
+    width: 400;
+    align-content: center;
+    background: beige;
+    position: relative;
+    top: 150px;
+    left: 455px;
+}
+
+.CheP
+{
+    font-size: 35px;
+    color: black;
+    border: yellow;
+    text-align: center;
+    border-width: 5px ;
+    border-style: solid;
+    border-radius: 15px;
+    height: 40;
+    width: 400;
+    align-content: center;
+    background: yellow;
+    position: relative;
+    top: 150px;
+    left: 455px;
+}
+
+.ChoP
+{
+    font-size: 35px;
+    color: chocolate;
+    border: brown;
+    text-align: center;
+    border-width: 5px ;
+    border-style: solid;
+    border-radius: 15px;
+    height: 40;
+    width: 300;
+    align-content: center;
+    background: brown;
+    position: relative;
+    top: 150px;
+    left: 500px;
+}
+
+.SP
+{
+    font-size: 35px;
+    color: pi;
+    border: red;
+      text-align: center;
+    border-width: 5px ;
+    border-style: solid;
+    border-radius: 15px;
+    height: 40;
+    width: 300;
+    align-content: center;
+    background: red;
+    position: relative;
+    top: 150px;
+    left: 500px; 
+}
+
+.UP
+{
+    font-size: 35px;
+    color: pink;
+    border: violet;
+    text-align: center;
+    border-width: 5px ;
+    border-style: solid;
+    border-radius: 15px;
+    height: 40;
+    width: 400;
+    align-content: center;
+    background: violet;
+    position: relative;
+    top: 150px;
+    left: 455px; 
+}
+
+
+.k
+{
+    font-size: 35px;
+    color: brown;
+    border: darkorange;
+    text-align: center;
+    border-width: 5px ;
+    border-style: solid;
+    border-radius: 15px;
+    height: 40;
+    width: 300;
+    align-content: center;
+    background: darkorange;
+    position: relative;
+    top: 150px;
+    left: 500px;
+}
+
+
+.prod2
+{
+    font-size: 30px;
+    color: aliceblue;
+    font-weight: bold;
+    text-decoration:double ;
+    border: black;
+    text-align: center;
+    border-style: solid;
+    border-radius: 20px;
+    height: 40;
+    width: 210px;
+    background: black;
+    position: absolute;
+    top: 600px;
+    left: 560px;
+    align-content: center;
+
+}
+
+img
+{
+    position: relative;
+    top: 120px;
+    left: 510px;
+    border: black;
+    border-radius:20px ;
+    justify-content: center;
+
+}
+
+.prod3
+{
+    font-size: 30px;
+    color: aliceblue;
+    font-weight: bold;
+    text-decoration:double ;
+    border: black;
+    text-align: center;
+    border-style: solid;
+    border-radius: 20px;
+    height: 40;
+    width: 210px;
+    background: black;
+    position: absolute;
+    top: 1020px;
+    left: 560px;
+    align-content: center;
+
+}
+
+.prod4
+{
+    font-size: 30px;
+    color: aliceblue;
+    font-weight: bold;
+    text-decoration:double ;
+    border: black;
+    text-align: center;
+    border-style: solid;
+    border-radius: 20px;
+    height: 40;
+    width: 210px;
+    background: black;
+    position: absolute;
+    top: 1440px;
+    left: 560px;
+    align-content: center;
+
+}
+
+.prod5
+{
+    font-size: 30px;
+    color: aliceblue;
+    font-weight: bold;
+    text-decoration:double ;
+    border: black;
+    text-align: center;
+    border-style: solid;
+    border-radius: 20px;
+    height: 40;
+    width: 210px;
+    background: black;
+    position: absolute;
+    top: 1860px;
+    left: 560px;
+    align-content: center;
+
+}
+
+.prod6
+{
+    font-size: 30px;
+    color: aliceblue;
+    font-weight: bold;
+    text-decoration:double ;
+    border: black;
+    text-align: center;
+    border-style: solid;
+    border-radius: 20px;
+    height: 40;
+    width: 210px;
+    background: black;
+    position: absolute;
+    top: 2280px;
+    left: 560px;
+    align-content: center;
+
+}
+
+.prod7
+{
+    font-size: 30px;
+    color: aliceblue;
+    font-weight: bold;
+    text-decoration:double ;
+    border: black;
+    text-align: center;
+    border-style: solid;
+    border-radius: 20px;
+    height: 40;
+    width: 210px;
+    background: black;
+    position: absolute;
+    top: 2700px;
+    left: 560px;
+    align-content: center;
+
+}
