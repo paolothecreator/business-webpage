@@ -1,0 +1,105 @@
+body
+{
+    color:black;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    font-weight:900px ;
+    background-image:url(anime2.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+
+}
+
+
+    
+
+
+.home
+{
+font-size: 30px;
+    color: white;
+    background-color: black;
+    font-weight: bold;
+    text-decoration:double ;
+    margin-left: 720px;
+    border: black;
+    border-style: solid;
+    border-radius: 15px;
+    height: 40;
+    width: 300;
+    background: black;
+}
+
+.abt
+{
+font-size: 30px;
+    color: white;
+    background-color: black;
+    font-weight: bold;
+    text-decoration:double ;
+    border: black;
+    border-style: solid;
+    border-radius: 15px;
+    height: 40;
+    width: 300;
+    background: black;
+}
+
+.prod
+{
+font-size: 30px;
+    color: white;
+    background-color: black;
+    font-weight: bold;
+    text-decoration:double ;
+    border: black;
+    border-style: solid;
+    border-radius: 15px;
+    height: 40;
+    width: 300;
+    background: black;
+}
+
+.cont
+{
+font-size: 30px;
+    color: white;
+    background-color: black;
+    font-weight: bold;
+    text-decoration:double ;
+    border: black;
+    border-style: solid;
+    border-radius: 15px;
+    height: 40;
+    width: 300;
+    background: black;
+}
+
+h1
+{  
+    font-family: handwriting;
+    position: absolute;
+    top: 30px;
+    width: 100%;
+    text-align: center;
+    font-size: 120px;
+    border:0 solid white;
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+}
+
+p
+{
+    font-family: cursive;
+    position: absolute;
+    top: 250px;
+    width: 100%;
+    text-align: center;
+    font-size: 35px;
+    border:0 solid white;
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+
+}
